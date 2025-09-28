@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard - Technip Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="brand">udhaya</div>
+    <nav class="navlinks">
+      <span class="navitem">Prediction ▾</span>
+      <span class="navitem">Graph</span>
+      <span class="navitem">Notebook ▾</span>
+      <button id="logoutBtn" class="btn small">Logout →</button>
+    </nav>
+  </header>
+<section class="big-content">
+  <!-- Slider container with images and text overlay -->
+  <div class="slider-container">
+    <!-- Slider Text: Appears directly on top of the image -->
+    <div class="slider-text">
+      <h3>Welcome To Dashboard</h3>
+      <p>Intrusion Detection System for Wireless Sensor Networks</p>
+    </div>
+
+    <!-- Image Slider Section -->
+    <div class="slider">
+      <div class="slides">
+        <!-- First Image -->
+        <img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg" alt="Slide 1" />
+        <!-- Second Image -->
+        <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg" alt="Slide 2" />
+        <!-- Third Image -->
+        <img src="https://images.pexels.com/photos/1089438/pexels-photo-1089438.jpeg" alt="Slide 3" />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+ <main class="dashboard">
+  <aside class="form-panel">
+    <h2>FORM</h2>
+
+    <form id="frameForm" class="form-vertical">
+
+      <label>
+        <span>PKSeqID:</span>
+        <input name="offsetShift" type="text" />
+      </label>
+
+      <label>
+        <span>stime:</span>
+        <input name="timeEpoch" type="text" />
+      </label>
+
+      <label>
+        <span>flgs:</span>
+        <input name="timeDelta" type="text" />
+      </label>
+
+      <label>
+        <span>proto:</span>
+        <input name="timeDeltaDisplayed" type="text" />
+      </label>
+
+      <label>
+        <span>saddr:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>sport:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>daddr:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>dport:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>pkts:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>bytes:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>state:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>ltime:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>seq:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>dur:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>mean:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>stddev:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>smac:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>dmac:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>sum:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>min:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>max:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>spkts:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>dpkts:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>sbytes:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>dbytes:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>rate:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>srate:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <label>
+        <span>drate:</span>
+        <input name="timeRelative" type="text" />
+      </label>
+
+      <div style="margin-top: 20px;">
+        <button type="submit" class="btn primary">Submit</button>
+      </div>
+
+    </form>
+
+    <div id="frmMsg" class="msg"></div>
+  </aside>
+</main>
+
+  <script src="script.js"></script>
+</body>
+</html>
